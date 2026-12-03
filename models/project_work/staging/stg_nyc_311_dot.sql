@@ -1,4 +1,4 @@
-SQL
+
 -- Clean and standardize 311 DOT service request data
 -- One row per service request
 
